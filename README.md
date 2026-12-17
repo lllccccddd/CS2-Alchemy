@@ -1,6 +1,6 @@
 # CS2 炼金助手
 
-**[下载 Windows 版 · CS2Alchemy.exe](https://github.com/chudongliu/CS2-Alchemy/releases/latest/download/CS2Alchemy.exe)**　｜　[查看版本记录和校验值](https://github.com/chudongliu/CS2-Alchemy/releases)
+**[下载 Windows 版 · CS2Alchemy.exe](https://github.com/lllccccddd/CS2-Alchemy/releases/latest/download/CS2Alchemy.exe)**　｜　[查看版本记录和校验值](https://github.com/lllccccddd/CS2-Alchemy/releases)
 
 纯公益免费。下载后双击运行，无需安装或登录 Steam。请使用带有 .NET Framework 4.8 的 Windows 10 或 11。本仓库提供程序下载和使用说明。
 
@@ -23,4 +23,4 @@
 
 行情来自 [OpenSkin](https://openskin.dev/)，配方参考 [CS2UP](https://cs2up.cn/tradeup.html) 和 [CS2TradeUp](https://cs2tradeup.gg/)，均按国内人民币报价估算。饰品目录基于 [ByMykel/CSGO-API](https://github.com/ByMykel/CSGO-API)，许可见软件内「数据与设置」。图片从 Steam 按需加载。软件与 Valve 及各交易平台无隶属关系。
 
-如直链未开始下载，请前往 [最新版本](https://github.com/chudongliu/CS2-Alchemy/releases/latest) 的 **Assets**，选择 `CS2Alchemy.exe`。程序尚未数字签名，可在版本说明中核对 SHA-256。反馈问题请使用 [Issues](https://github.com/chudongliu/CS2-Alchemy/issues)，请勿提交账号或登录凭据。
+如直链未开始下载，请前往 [最新版本](https://github.com/lllccccddd/CS2-Alchemy/releases/latest) 的 **Assets**，选择 `CS2Alchemy.exe`。程序尚未数字签名，可在版本说明中核对 SHA-256。反馈问题请使用 [Issues](https://github.com/lllccccddd/CS2-Alchemy/issues)，请勿提交账号或登录凭据。
